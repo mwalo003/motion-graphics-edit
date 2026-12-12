@@ -1,0 +1,153 @@
+[
+ {
+  "id": "b01",
+  "type": "KeywordSlam",
+  "durationInFrames": 45,
+  "props": {
+   "lines": [
+    "SIGNAL",
+    "VS NOISE"
+   ],
+   "accent": [
+    1
+   ],
+   "label": "WHAT MATTERS"
+  }
+ },
+ {
+  "id": "b02",
+  "type": "Counter",
+  "durationInFrames": 55,
+  "props": {
+   "from": 2026,
+   "to": 1453,
+   "label": "BACK IN HISTORY",
+   "startFrame": 3,
+   "countFrames": 32
+  }
+ },
+ {
+  "id": "b03",
+  "type": "Counter",
+  "durationInFrames": 50,
+  "props": {
+   "from": 0,
+   "to": 250000,
+   "prefix": "KSH ",
+   "separators": true,
+   "label": "MONTHLY REVENUE",
+   "countFrames": 30
+  }
+ },
+ {
+  "id": "b04",
+  "type": "Dial",
+  "durationInFrames": 75,
+  "props": {
+   "values": [
+    55,
+    100
+   ],
+   "stepAt": [
+    4,
+    40
+   ],
+   "label": "CAPACITY USED"
+  }
+ },
+ {
+  "id": "b05",
+  "type": "Checklist",
+  "durationInFrames": 80,
+  "props": {
+   "title": "3 THINGS",
+   "accentWord": "3",
+   "items": [
+    "Know your number",
+    "Track it daily",
+    "Fix one leak"
+   ],
+   "tickAt": [
+    10,
+    32,
+    54
+   ]
+  }
+ },
+ {
+  "id": "b06",
+  "type": "Clock",
+  "durationInFrames": 55,
+  "props": {
+   "value": "18",
+   "unit": "HOURS",
+   "label": "EVERY SINGLE DAY"
+  }
+ },
+ {
+  "id": "b07",
+  "type": "Lightbulb",
+  "durationInFrames": 60,
+  "props": {
+   "title": "ONE IDEA",
+   "accentWord": "IDEA",
+   "labels": [
+    "CHEAP",
+    "SIMPLE",
+    "TESTED"
+   ]
+  }
+ },
+ {
+  "id": "b08",
+  "type": "PhoneSignal",
+  "durationInFrames": 55,
+  "props": {
+   "mode": "signal",
+   "title": "SIGNAL",
+   "accentWord": "SIGNAL",
+   "app": "PAYMENTS",
+   "message": "Payment received"
+  }
+ },
+ {
+  "id": "b09",
+  "type": "PhoneSignal",
+  "durationInFrames": 55,
+  "props": {
+   "mode": "noise",
+   "title": "NOISE",
+   "accentWord": "NOISE",
+   "app": "MESSAGE",
+   "message": "Payment received"
+  }
+ },
+ {
+  "id": "ex_listpop",
+  "type": "ListPop",
+  "durationInFrames": 150,
+  "format": "png",
+  "props": {
+   "y": 225,
+   "size": 42,
+   "active": 2,
+   "items": [
+    {
+     "n": 1,
+     "text": "DOING IT QUIETLY",
+     "at": 0
+    },
+    {
+     "n": 2,
+     "text": "DOING IT + TEACHING",
+     "at": 0
+    },
+    {
+     "n": 3,
+     "text": "TEACH WHAT THEY DON'T KNOW",
+     "at": 30
+    }
+   ]
+  }
+ }
+]

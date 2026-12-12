@@ -1,0 +1,370 @@
+{
+ "video": "cut.mp4",
+ "matte": "matte.mp4",
+ "ass": "captions.ass",
+ "fontsdir": "fonts",
+ "face": [
+  540,
+  820
+ ],
+ "grade": "grade.json",
+ "zoom_events": [
+  [
+   0,
+   3.6,
+   1.06,
+   2.6,
+   0.5
+  ],
+  [
+   21.9,
+   26.6,
+   1.09,
+   0.5,
+   0.5
+  ],
+  [
+   27.3,
+   31.8,
+   1.1,
+   0.5,
+   0.5
+  ],
+  [
+   34.4,
+   37.9,
+   1.06,
+   0.6,
+   0.5
+  ],
+  [
+   38.3,
+   42.0,
+   1.1,
+   0.5,
+   0.5
+  ],
+  [
+   53.5,
+   58.0,
+   1.08,
+   0.5,
+   0.5
+  ],
+  [
+   60.9,
+   64.3,
+   1.06,
+   0.6,
+   0.5
+  ],
+  [
+   64.9,
+   67.7,
+   1.08,
+   0.5,
+   0.5
+  ],
+  [
+   68.3,
+   71.3,
+   1.1,
+   0.5,
+   0.5
+  ],
+  [
+   79.0,
+   83.6,
+   1.1,
+   0.5,
+   0.5
+  ],
+  [
+   87.4,
+   90.5,
+   1.08,
+   0.5,
+   0.5
+  ],
+  [
+   91.1,
+   93.8,
+   1.1,
+   0.5,
+   0.5
+  ]
+ ],
+ "crf": 15,
+ "preset": "slow",
+ "beats": [
+  {
+   "id": "b01",
+   "type": "TitleBox",
+   "start": 0.0,
+   "durationInFrames": 93,
+   "props": {
+    "lines": [
+     "Remote work:",
+     "3 kinds of people"
+    ],
+    "accent": [
+     1
+    ],
+    "y": 230,
+    "size": 60
+   },
+   "format": "png",
+   "file": "gfx/b01.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b02",
+   "type": "PillCompare",
+   "start": 5.1,
+   "durationInFrames": 135,
+   "props": {
+    "y": 260,
+    "rows": [
+     {
+      "text": "PAINTING EVERYBODY BLACK",
+      "good": false,
+      "at": 4,
+      "strikeAt": 98
+     }
+    ]
+   },
+   "format": "png",
+   "file": "gfx/b02.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b03",
+   "type": "BehindText",
+   "start": 11.45,
+   "durationInFrames": 59,
+   "props": {
+    "word": "3 KINDS",
+    "y": 470,
+    "size": 215
+   },
+   "format": "png",
+   "file": "gfx/b03.mkv",
+   "opaque": false,
+   "behind": true
+  },
+  {
+   "id": "b04",
+   "type": "ListPop",
+   "start": 16.05,
+   "durationInFrames": 167,
+   "props": {
+    "y": 235,
+    "size": 48,
+    "items": [
+     {
+      "n": 1,
+      "text": "DOING IT QUIETLY",
+      "at": 4
+     }
+    ],
+    "active": 0
+   },
+   "format": "png",
+   "file": "gfx/b04.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b05",
+   "type": "ListPop",
+   "start": 32.05,
+   "durationInFrames": 176,
+   "props": {
+    "y": 235,
+    "size": 44,
+    "items": [
+     {
+      "n": 1,
+      "text": "DOING IT QUIETLY",
+      "at": 0
+     },
+     {
+      "n": 2,
+      "text": "DOING IT + TEACHING",
+      "at": 50
+     }
+    ],
+    "active": 1
+   },
+   "format": "png",
+   "file": "gfx/b05.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b06",
+   "type": "PillCompare",
+   "start": 42.25,
+   "durationInFrames": 188,
+   "props": {
+    "y": 260,
+    "rows": [
+     {
+      "text": "KNOW THE WORK",
+      "good": true,
+      "at": 4
+     },
+     {
+      "text": "KNOW HOW TO GET CLIENTS",
+      "good": true,
+      "at": 119
+     }
+    ]
+   },
+   "format": "png",
+   "file": "gfx/b06.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b07",
+   "type": "ListPop",
+   "start": 48.85,
+   "durationInFrames": 138,
+   "props": {
+    "y": 225,
+    "size": 40,
+    "items": [
+     {
+      "n": 1,
+      "text": "DOING IT QUIETLY",
+      "at": 0
+     },
+     {
+      "n": 2,
+      "text": "DOING IT + TEACHING",
+      "at": 0
+     },
+     {
+      "n": 3,
+      "text": "TEACH WHAT THEY DON'T KNOW",
+      "at": 36
+     }
+    ],
+    "active": 2
+   },
+   "format": "png",
+   "file": "gfx/b07.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b08",
+   "type": "PillCompare",
+   "start": 58.2,
+   "durationInFrames": 183,
+   "props": {
+    "y": 260,
+    "rows": [
+     {
+      "text": "THEORY KNOWLEDGE",
+      "good": true,
+      "at": 4
+     },
+     {
+      "text": "PRACTICAL KNOWLEDGE",
+      "good": false,
+      "at": 93,
+      "strikeAt": 114
+     }
+    ]
+   },
+   "format": "png",
+   "file": "gfx/b08.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b09",
+   "type": "BehindText",
+   "start": 71.55,
+   "durationInFrames": 56,
+   "props": {
+    "word": "OFFLINE",
+    "y": 470,
+    "size": 205
+   },
+   "format": "png",
+   "file": "gfx/b09.mkv",
+   "opaque": false,
+   "behind": true
+  },
+  {
+   "id": "b10",
+   "type": "FlowChain",
+   "start": 74.9,
+   "durationInFrames": 120,
+   "props": {
+    "y": 290,
+    "scale": 0.84,
+    "nodes": [
+     {
+      "label": "SCROLL",
+      "at": 4
+     },
+     {
+      "label": "COMMENT",
+      "at": 28
+     },
+     {
+      "label": "BACK TO WORK",
+      "at": 79,
+      "final": true
+     }
+    ]
+   },
+   "format": "png",
+   "file": "gfx/b10.mkv",
+   "opaque": false,
+   "behind": false
+  },
+  {
+   "id": "b11",
+   "type": "BehindText",
+   "start": 83.8,
+   "durationInFrames": 105,
+   "props": {
+    "word": "VERY FEW",
+    "y": 470,
+    "size": 165
+   },
+   "format": "png",
+   "file": "gfx/b11.mkv",
+   "opaque": false,
+   "behind": true
+  },
+  {
+   "id": "b12",
+   "type": "TitleBox",
+   "start": 93.9,
+   "durationInFrames": 107,
+   "props": {
+    "lines": [
+     "Which one are you?",
+     "1, 2 or 3?"
+    ],
+    "accent": [
+     1
+    ],
+    "y": 230,
+    "size": 58
+   },
+   "format": "png",
+   "file": "gfx/b12.mkv",
+   "opaque": false,
+   "behind": false
+  }
+ ]
+}

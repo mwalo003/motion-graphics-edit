@@ -19,7 +19,11 @@ the speaker's head). It finishes with a viewer-style quality check and saves the
 | `examples/video34/` | A complete worked example: cutlist, words, beats, edit.json and edit plan |
 | `setup-node-tools.sh`, `package*.json` | Installs Remotion, HyperFrames and a headless Chromium |
 
-On Max's computer these files live in `Desktop\Claude files\AI VIdeo Editor\_setup` (the repo root = `_setup`).
+Put these files in a folder called `_setup` inside your video folder (the repo root = `_setup`), next to `RAW`, `DONE`,
+`REFERENCE` and `VIDEO IDEAS`.
+
+The skill is written for one creator, Max, and the show *The Counter*. Before you use it, change the name, the folder paths and the style
+rules in `SKILL.md` to your own.
 
 ## Pipeline
 ```
@@ -33,3 +37,7 @@ edit.json  -> render_chunks.sh (compose.py per 10 s chunk) -> concat + voice.sh 
 ffmpeg with libass, Python 3 with `faster-whisper opencv-python-headless onnxruntime numpy`, Node 20+.
 No GPU and no paid services. `bash setup-node-tools.sh` installs the Node side; `bash models/fetch_model.sh`
 gets the matting model (GPL-3.0, not stored here).
+
+## License
+MIT for the code in this repo. See [LICENSE](LICENSE). The Montserrat fonts are under the SIL Open Font License, and Remotion
+and the matting model have licences of their own.

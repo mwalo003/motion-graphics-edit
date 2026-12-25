@@ -8,7 +8,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@remotion/cli": "^4.0.543",
     "@sparticuz/chromium": "^153.0.0",

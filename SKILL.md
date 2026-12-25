@@ -30,7 +30,7 @@ What the command does:
 
 ## Folders
 
-- Raw clips: `C:\Users\Admin\Desktop\Claude files\AI VIdeo Editor\RAW`
+- Raw clips: `<your video folder>\AI VIdeo Editor\RAW`
 - Finished edits: `...\AI VIdeo Editor\DONE`
 - References: `...\AI VIdeo Editor\REFERENCE`
 - Scripts and ideas: `...\AI VIdeo Editor\VIDEO IDEAS`
